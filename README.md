@@ -72,10 +72,10 @@
 
 # 4. 데모 영상
  - 애플리케이션 데모 <br>
-    [![Application Demo](http://img.youtube.com/vi/dJYOpcYKwLI/0.jpg)](https://youtu.be/dJYOpcYKwLI)
+    [![Application Demo](http://img.youtube.com/vi/KkQh8_6QhnA/0.jpg)](https://youtu.be/KkQh8_6QhnA)
 
  - Object Detection 데모 <br>
-    [![Object Detection Demo](http://img.youtube.com/vi/kk1bruN_Pu4/0.jpg)](https://youtu.be/kk1bruN_Pu4)
+    [![Object Detection Demo](http://img.youtube.com/vi/RDQxJio6pVw/0.jpg)](https://youtu.be/RDQxJio6pVw)
    
  - Fall Detection 데모 <br>
-   [![Fall Detection Demo](http://img.youtube.com/vi/oH1hj0IUWIs/0.jpg)](https://youtu.be/oH1hj0IUWIs)
+   [![Fall Detection Demo](http://img.youtube.com/vi/mwzYx0fvQ3w/0.jpg)](https://youtu.be/mwzYx0fvQ3w)
